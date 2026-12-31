@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#8e1d43"><title>For Rithu ❤️</title>
+<style>
+:root{--wine:#64132f;--red:#a51f4d;--rose:#ed789b;--pink:#ffd9e5;--cream:#fff8fa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--wine);font-family:Georgia,serif;background:linear-gradient(145deg,#fff0f4,#ffc7d8 55%,#f4a5bd);overflow-x:hidden}
+#intro{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;overflow:hidden;background:radial-gradient(ellipse at center,#fff6f8 0,#ffd9e5 42%,#e98ca8 100%)}
+.intro-content{position:relative;z-index:3;padding:25px 18px}.kicker{font:600 10px Arial;letter-spacing:.3em;text-transform:uppercase;color:#96304f}
+h1{font-size:clamp(3.2rem,12vw,7rem);line-height:.92;margin:18px 0;color:#971d48;text-shadow:0 8px 28px #a51f4d22}
+.intro-content p{font-size:clamp(1rem,3vw,1.25rem);line-height:1.6;max-width:500px;margin:20px auto;color:#6c2440}
+#heartBtn{width:clamp(130px,28vw,190px);height:clamp(130px,28vw,190px);border:0;background:transparent;cursor:pointer;position:relative;margin:20px auto;display:block;filter:drop-shadow(0 12px 22px #a51f4d44);animation:heartbeat 1.35s infinite}
+#heartBtn span{font-size:clamp(105px,23vw,155px);line-height:1;color:#c52258;text-shadow:inset 0 0 10px #fff}
+#heartBtn small{position:absolute;inset:0;display:grid;place-items:center;color:white;font:600 11px Arial;letter-spacing:.1em;padding-top:12px}
+@keyframes heartbeat{0%,100%{transform:scale(1)}12%{transform:scale(1.09)}25%{transform:scale(1)}38%{transform:scale(1.06)}}
+.petal{position:absolute;top:-50px;z-index:1;pointer-events:none;color:#b51e50;opacity:.8;animation:fall linear infinite;text-shadow:0 3px 5px #8c1b3b22}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(680deg);opacity:.05}}
+#intro.burst #heartBtn{animation:none;transform:scale(1.3);opacity:0;transition:.35s}
+.burstbit{position:fixed;z-index:10;pointer-events:none;font-size:25px;animation:burst .95s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) scale(.1) rotate(240deg);opacity:0}}
+#main{display:none}.section{max-width:960px;margin:auto;padding:75px 18px;text-align:center}.section h2{font-size:clamp(2rem,6vw,3.5rem);color:#9c204b;margin:12px 0}.sub{font:14px/1.7 Arial;color:#79324d}
+.panel{background:#fff9fbce;border:1px solid #fff;border-radius:25px;padding:24px;box-shadow:0 18px 48px #8e1d431c}
+.letter{max-width:720px;margin:25px auto;text-align:left;font-size:clamp(1.02rem,2.5vw,1.2rem);line-height:1.9;white-space:pre-line}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:14px;margin-top:25px}.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:17px;border:3px solid #fff;box-shadow:0 10px 25px #8e1d431c}
+.upload{display:inline-block;margin:14px 5px;padding:12px 18px;border:1px solid #c65a7c;border-radius:99px;background:#fff8;color:#8f2048;font:13px Arial;cursor:pointer}.upload input{display:none}
+.musicbox{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px}.musicbox audio{width:min(100%,440px)}
+.final{background:linear-gradient(145deg,#9e204a,#54132e);color:#fff4f7;border-radius:30px;padding:45px 22px;box-shadow:0 20px 45px #63142f33}.final h2{color:white;font-size:clamp(2.4rem,8vw,4.8rem)}.final p{line-height:1.8;font-size:1.1rem}.footer{text-align:center;padding:25px;font:11px Arial;color:#7c3150}
+button:focus-visible,.upload:focus-within{outline:3px solid #65142f;outline-offset:4px}
+@media(min-width:700px){.section{padding-top:95px;padding-bottom:95px}}
+</style></head>
+<body>
+<section id="intro">
+ <div class="intro-content">
+  <div class="kicker">A little surprise, made with love</div>
+  <h1>For My Ponneeeeee ❤️</h1>
+  <p>Let the petals fall… and tap the heart to open a little piece of my heart.</p>
+  <button id="heartBtn" aria-label="Break open the heart"><span>♥</span><small>TOUCH MY HEART</small></button>
+  <div class="kicker">A new year wish, just for you · 2027</div>
+ </div>
+</section>
+<main id="main">
+ <section class="section">
+  <div class="kicker">A letter from my heart</div><h2>Dear Rithu… 💌</h2>
+  <div class="panel letter" id="letter">My dearest Rithu,
+
+Before this new year begins, I just want you to know how special you are to me. Thank you for every smile, every little moment, and every memory we have made.
+
+I may not always find the perfect words, but I hope I always make you feel loved, valued, and appreciated.
+
+May 2027 bring you beautiful days, big achievements, good health, and endless happiness. I hope we make many more beautiful memories together.
+
+No matter how many new years come and go, I’ll keep choosing you.
+
+Happy New Year, my love. ❤️</div>
+ </section>
+ <section class="section">
+  <div class="kicker">Little moments, forever memories</div><h2>Our Memories 📸</h2>
+  <p class="sub">These are demo pictures for now. Replace them with your own photos in the <b>photos</b> folder, keeping the same filenames.</p>
+  <div class="gallery" id="gallery"><img src="photos/pic1.jpeg" alt="Demo memory 1"><img src="photos/pic2.jpeg" alt="Demo memory 2"><img src="photos/pic3.jpeg" alt="Demo memory 1"><img src="photos/pic4.jpeg" alt="Demo memory 1"><img src="photos/pic5.jpeg" alt="Demo memory 1"><img src="photos/pic6.jpeg" alt="Demo memory 1"><img src="photos/pic7.jpeg" alt="Demo memory 1"></div>
+  <label class="upload">＋ Preview your photos<input id="photoPicker" type="file" accept="image/*" multiple></label>
+ </section>
+ <section class="section">
+  <div class="kicker">A song close to our hearts</div>
+<h2>Our Favourite Song 🎶</h2>
+<p class="sub">A song we once loved, a melody filled with memories. I haven't forgotten it. I'm playing the entire song just for you, in the background, as you explore this little surprise. ❤️</p>
+  <!-- <p class="sub">A tiny demo melody is included. Replace it with her favourite song in the <b>music</b> folder, keeping the filename <b>demo-melody.wav</b> (or update the audio source in index.html).</p> -->
+  <div class="panel musicbox"><span>♡</span>
+    
+    <audio id="backgroundMusic" loop preload="auto">
+    <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+    <span>♡</span></div>
+ </section>
+ <section class="section"><div class="final">
+  <div class="kicker" style="color:#ffd7e4">A new year, another chapter</div>
+  <h2>Happy New Year<br>2027, Rithu! ❤️</h2>
+  <p>New year, new memories, and a thousand little reasons to smile. I hope this year brings you happiness, peace, and everything your heart wishes for.</p>
+  <p><strong>My favourite part of every year is having you in my life.</strong></p>
+  <div style="font-size:42px">🌹 ✨ 💗 ✨ 🌹</div>
+ </div></section>
+ <div class="footer">Created with love, just for Rithu · 2027</div>
+</main>
+<script>
+const intro = document.getElementById('intro');
+const main = document.getElementById('main');
+const btn = document.getElementById('heartBtn');
+const music = document.getElementById('backgroundMusic');
+
+// Falling petals
+for (let i = 0; i < 34; i++) {
+    let p = document.createElement('i');
+
+    p.className = 'petal';
+    p.textContent = ['✿', '❀', '♥'][i % 3];
+
+    p.style.left = Math.random() * 100 + '%';
+    p.style.animationDuration = (8 + Math.random() * 13) + 's';
+    p.style.animationDelay = (-Math.random() * 18) + 's';
+    p.style.fontSize = (12 + Math.random() * 18) + 'px';
+
+    p.style.setProperty(
+        '--drift',
+        (Math.random() * 160 - 80) + 'px'
+    );
+
+    intro.appendChild(p);
+}
+
+// Heart click: Play music and reveal everything
+btn.addEventListener('click', async () => {
+
+    if (intro.classList.contains('burst')) return;
+
+    // Start music immediately after user interaction
+    try {
+        music.volume = 0.8;
+        await music.play();
+    } catch (error) {
+        console.log('Music playback error:', error);
+    }
+
+    // Heart animation
+    intro.classList.add('burst');
+
+    const r = btn.getBoundingClientRect();
+
+    const cx = r.left + r.width / 2;
+    const cy = r.top + r.height / 2;
+
+    // Heart explosion
+    for (let i = 0; i < 34; i++) {
+
+        let b = document.createElement('div');
+
+        b.className = 'burstbit';
+
+        b.textContent =
+            i % 3 === 0 ? '🌹' :
+            i % 2 ? '♥' : '💗';
+
+        b.style.left = cx + 'px';
+        b.style.top = cy + 'px';
+
+        let a = Math.PI * 2 * i / 34;
+        let dist = 90 + Math.random() * 170;
+
+        b.style.setProperty('--x', Math.cos(a) * dist + 'px');
+        b.style.setProperty('--y', Math.sin(a) * dist + 'px');
+
+        document.body.appendChild(b);
+
+        setTimeout(() => b.remove(), 1100);
+    }
+
+    // Reveal complete website
+    setTimeout(() => {
+
+        intro.style.display = 'none';
+        main.style.display = 'block';
+
+        window.scrollTo({
+            top: 0,
+            behavior: 'instant'
+        });
+
+    }, 650);
+
+});
+
+// Photo preview functionality
+document.getElementById('photoPicker')
+.addEventListener('change', e => {
+
+    const gallery = document.getElementById('gallery');
+
+    gallery.innerHTML = '';
+
+    [...e.target.files].forEach(file => {
+
+        let img = document.createElement('img');
+
+        img.src = URL.createObjectURL(file);
+        img.alt = 'Selected memory';
+
+        gallery.appendChild(img);
+
+    });
+
+});
+</script></body></html>

@@ -1,0 +1,24 @@
+RITHULYA NEW YEAR SURPRISE — FINAL DEMO SITE
+
+OPEN / PREVIEW
+- Open index.html in Chrome.
+
+REPLACE THE DEMO PHOTOS
+- Open the photos folder.
+- Replace memory-1.svg, memory-2.svg, memory-3.svg with your own images.
+- Keep the exact filenames. (You can use JPG/PNG too, but then update the matching src paths in index.html.)
+
+REPLACE THE DEMO SONG
+- Open the music folder.
+- Replace demo-melody.wav with your chosen audio file and keep the filename demo-melody.wav.
+- If using MP3, change the audio src in index.html to music/your-song.mp3.
+
+CUSTOMISE THE LETTER
+- Open index.html in a text editor and edit the text inside <div class="panel letter" id="letter"> ... </div>.
+
+UPLOAD / SHARE
+- Upload index.html plus the photos and music folders together to your hosting public_html folder.
+- Do not upload only index.html; the photos and audio need their folders.
+- Test the public link on a phone before sending it to Rithulya.
+
+The demo melody and demo graphics are placeholders, not her actual song or photos.
